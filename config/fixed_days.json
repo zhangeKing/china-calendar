@@ -1,0 +1,104 @@
+{
+  "international": [
+    {
+      "name": "国际妇女节",
+      "month": 3,
+      "day": 8
+    },
+    {
+      "name": "世界水日",
+      "month": 3,
+      "day": 22
+    },
+    {
+      "name": "世界卫生日",
+      "month": 4,
+      "day": 7
+    },
+    {
+      "name": "世界地球日",
+      "month": 4,
+      "day": 22
+    },
+    {
+      "name": "国际劳动节纪念日",
+      "month": 5,
+      "day": 1
+    },
+    {
+      "name": "国际儿童节",
+      "month": 6,
+      "day": 1
+    },
+    {
+      "name": "世界环境日",
+      "month": 6,
+      "day": 5
+    },
+    {
+      "name": "国际青年日",
+      "month": 8,
+      "day": 12
+    },
+    {
+      "name": "国际扫盲日",
+      "month": 9,
+      "day": 8
+    },
+    {
+      "name": "联合国日",
+      "month": 10,
+      "day": 24
+    },
+    {
+      "name": "世界艾滋病日",
+      "month": 12,
+      "day": 1
+    },
+    {
+      "name": "世界人权日",
+      "month": 12,
+      "day": 10
+    }
+  ],
+  "western": [
+    {
+      "name": "情人节",
+      "month": 2,
+      "day": 14
+    },
+    {
+      "name": "愚人节",
+      "month": 4,
+      "day": 1
+    },
+    {
+      "name": "万圣节",
+      "month": 10,
+      "day": 31
+    },
+    {
+      "name": "圣诞节",
+      "month": 12,
+      "day": 25
+    }
+  ],
+  "western_rules": [
+    {
+      "name": "复活节",
+      "rule": "easter_sunday"
+    },
+    {
+      "name": "母亲节",
+      "rule": "second_sunday_may"
+    },
+    {
+      "name": "父亲节",
+      "rule": "third_sunday_june"
+    },
+    {
+      "name": "美国感恩节（文化节日）",
+      "rule": "fourth_thursday_november"
+    }
+  ]
+}
